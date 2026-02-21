@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GENTLMANE STOR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">G S</div>
+        <nav>
+            <button id="cartBtn">🛒 السلة (<span id="cartCount">0</span>)</button>
+            <button id="loginBtn">تسجيل الدخول</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="products">
+            <!-- منتج واحد كمثال -->
+            <div class="product-card">
+                <img src="jeans.jpg" alt="جينز" class="product-img">
+                <h3>جينز موديل عصري</h3>
+                <p>الثمن: 400 درهم</p>
+                <button class="add-to-cart">أضف إلى السلة</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- نموذج تسجيل / فتح حساب -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>تسجيل الدخول / إنشاء حساب</h2>
+            <button class="social-login">تسجيل عبر فيسبوك</button>
+            <form id="loginForm">
+                <input type="text" placeholder="الإيميل أو رقم الهاتف" required>
+                <input type="password" placeholder="كلمة السر" required>
+                <button type="submit">تسجيل الدخول</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- سلة المشتريات -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>سلة المشتريات</h2>
+            <ul id="cartItems"></ul>
+            <p>المجموع: <span id="totalPrice">0</span> درهم</p>
+            <button id="checkoutBtn">الدفع عند التسليم</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
